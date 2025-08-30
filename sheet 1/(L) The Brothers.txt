@@ -1,0 +1,37 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+int main()
+{
+	string a;
+	string b;
+	string c;
+	string d;
+
+	cin >> a >> b >> c >> d;
+	if (b == d)
+	{
+		cout << "ARE Brothers";
+	}
+
+	else
+	{
+		cout << "NOT";
+	}
+
+
+
+
+	return 0;
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+	long long N ;
+	cin >> N ;
+	int M = 1 ;
+	long long x = (M*N + N*N)/2 ;
+	cout << x << "\n" ;
+
+	
+	return 0;
+}	
+
+
+
+
+
+
+
+   
+

@@ -1,0 +1,26 @@
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+void FAST()
+{
+	ios_base::sync_with_stdio(false);
+	cin.tie(NULL);
+	cout.tie(NULL);
+}
+int main()
+{
+	FAST();
+
+
+
+	int n;
+
+	cin >> n;
+
+	for (int j = 1; j <= 12; j++)
+
+		cout << n << " * "<< j << " " << "= " << j * n << "\n";
+
+	return 0;
+}

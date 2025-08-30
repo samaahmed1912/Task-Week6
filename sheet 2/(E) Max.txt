@@ -1,0 +1,26 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+int main()
+
+{
+
+
+	int m = 0;
+	int n;
+	cin >> n;
+	int N;
+	for (int j = 1; j <= n; j++)
+	{
+		cin >> N;
+		if (N > m)
+		{
+			m = N;
+		}
+		
+	}
+	cout << m << "\n";
+	
+	return 0;
+}

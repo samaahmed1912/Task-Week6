@@ -1,0 +1,34 @@
+
+#include <iostream>
+#include <cmath>
+#include<algorithm>
+using namespace std;
+void FAST()
+{
+	ios_base::sync_with_stdio(false);
+	cin.tie(NULL);
+	cout.tie(NULL);
+}
+
+int main()
+{
+	FAST();
+	char a;
+	cin >> a;
+	int b;
+	int n;
+	cin >>  n;
+	for (int i = 1; i <= n; i++)
+	{
+		cin >> b;
+		for (int j = 1; j <= b; j++)
+		{
+			cout << a ;
+		}
+		cout << "\n";
+	}
+
+	return 0;
+}
+
+

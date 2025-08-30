@@ -1,0 +1,31 @@
+
+#include <iostream>
+#include <cmath>
+#include<algorithm>
+using namespace std;
+void FAST()
+{
+	ios_base::sync_with_stdio(false);
+	cin.tie(NULL);
+	cout.tie(NULL);
+}
+
+int main()
+{
+	FAST();
+	int n;
+	cin >>  n;
+	for (int i = 1; i <= (4*n); i++)
+	{
+		
+		if (i % 4 == 0)
+		{
+			cout << "PUM" << "\n";
+		}
+		else cout << i << " ";
+	}
+
+	return 0;
+}
+
+

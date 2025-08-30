@@ -1,0 +1,24 @@
+#include <iostream>
+#include<iomanip>
+using namespace std;
+int main()
+{
+	double a = 3.141592653;
+	float R;
+	cin >> R ;
+	double Area = a * R * R;
+	cout << fixed << setprecision(9);
+	cout << Area;
+	
+	return 0;
+}	
+
+
+
+
+
+
+
+   
+
+

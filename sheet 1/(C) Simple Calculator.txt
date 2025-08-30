@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+     /*string  x ; 
+    cin >> x;
+
+    cout << "Hello,"<<" "<< x << "\n";
+
+        
+
+    int a;
+    long long b ;
+    char c ;
+    float d ;
+    double e;
+    cin >> a >> b >> c >> d >> e;
+    cout << a << "\n" << b << "\n" << c << "\n" << d << "\n" << e;
+*/
+    long long x;
+    long long y;
+    cin >> x >> y;
+    long long a = x + y;
+    long long b = x * y;
+    long long c = x - y;
+    cout << x <<" "<<"+"<<" "<< y <<" " <<"=" << " " << a << "\n" << x << " " << "*" << " " << y << " " << "=" << " " << b << "\n" << x << " " << "-" << " " << y << " " << "=" << " " << c << "\n";
+    return 0;
+
+}

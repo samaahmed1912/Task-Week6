@@ -1,0 +1,37 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+void FAST()
+{
+	ios_base::sync_with_stdio(false);
+	cin.tie(NULL);
+	cout.tie(NULL);
+}
+int main()
+{
+	FAST();
+
+	
+	int b = 0 ;
+	int n;
+	int a;
+	cin >> n;
+
+	for (int j = 1; j <=n; j++)
+	{
+
+		cin >> a;
+		if (a == 0)
+			cout << 0;
+		while (a!= 0 )
+		{	
+			cout << a % 10<<" ";
+			a = a / 10;
+		}
+		cout << endl;
+			
+		
+	}
+
+	return 0;
+}
