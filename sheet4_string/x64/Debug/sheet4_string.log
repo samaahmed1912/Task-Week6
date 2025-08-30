@@ -1,0 +1,48 @@
+﻿  (A)Create-A-New-String.cpp
+  (F)Way-Too-Long-Words.cpp
+  (G)Conversion.cpp
+  (H)Good-or-Bad.cpp
+  (I)Palindrome.cpp
+  (J)Count-Letters.cpp
+  (K)I-Love-strings.cpp
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(K)I-Love-strings.cpp(18,20): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(K)I-Love-strings.cpp(19,20): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(K)I-Love-strings.cpp(22,26): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(K)I-Love-strings.cpp(26,26): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (C)Compare.cpp
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(C)Compare.cpp(10,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(C)Compare.cpp(11,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (L)String-Functions.cpp
+  (M)Subsequence-String.cpp
+  (N)Max-Subsequence.cpp
+  (O)Sort-String.cpp
+  (P)Count-Words.cpp
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(P)Count-Words.cpp(72,5): error C2084: function 'int main(void)' already has a body
+      C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(P)Count-Words.cpp(7,5):
+      see previous definition of 'main'
+  
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(P)Count-Words.cpp(76,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(P)Count-Words.cpp(86,22): error C3688: invalid literal suffix 'c'; literal operator or literal operator template 'operator ""c' not found
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(P)Count-Words.cpp(86,36): error C2146: syntax error: missing ')' before identifier 'c'
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(P)Count-Words.cpp(87,9): error C2143: syntax error: missing ';' before '{'
+  (R)String-Score.cpp
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(R)String-Score.cpp(45,5): error C2084: function 'int main(void)' already has a body
+      C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(R)String-Score.cpp(7,5):
+      see previous definition of 'main'
+  
+  (S)Max-Split.cpp
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(S)Max-Split.cpp(8,23): warning C4101: 'n': unreferenced local variable
+  (T)URL.cpp
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(T)URL.cpp(10,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (U)New-Words.cpp
+  (V)Replace-Word.cpp
+  (W)Encrypt&Decrypt Message.cpp
+  (X)Comparison.cpp
+  Generating Code...
+  Compiling...
+  (Y)Min-Cost-String.cpp
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(Y)Min-Cost-String.cpp(44,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sama2\source\repos\sheet4_string\sheet4_string\(Y)Min-Cost-String.cpp(66,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (Z)Clean-Code.cpp
+  Source.cpp
+  Generating Code...
